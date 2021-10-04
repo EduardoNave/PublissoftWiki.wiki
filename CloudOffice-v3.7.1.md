@@ -1,5 +1,3 @@
-# **CloudOffice v3.7.1**
-
 Introduciendo la versión 3.7.1 de Cloud Office se agrega una interfaz principal refrescada, con características importantes para mejorar el flujo de trabajo además de una reorganización de los elementos, atajos de teclado para guardar las notas, y la agrupación de los controles del programa dentro de un menú desplegable.
 
 ### Tareas recientes
