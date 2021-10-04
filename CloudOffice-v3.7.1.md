@@ -63,5 +63,3 @@ Así como los controles conocidos para acceder al soporte:
 Y finalmente los controles conocidos para acceder al **Acerca de**, datos del **Registro** de licencia, o agregar una nueva, **Cerrar sesión** o **Salir** del programa
 
 ![image](https://user-images.githubusercontent.com/60411740/135778108-8d2dc582-89f7-408d-9e81-6562bbc58011.png)
-
-ayno
