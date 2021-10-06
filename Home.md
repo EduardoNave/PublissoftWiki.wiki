@@ -1,3 +1,5 @@
+## Condiciones de publicación
+
 Toda entrada de codificación, aportes de desarrollo, y contribuciones para el Framework CSS deberán ser publicadas a través de un `issue` nuevo, con la documentación requerida de:
 
 * Descripción, estructura, framework de desarrollo
